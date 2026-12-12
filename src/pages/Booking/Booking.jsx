@@ -34,9 +34,20 @@ const foodTypes = [
 
 const defaultFoodPrice = "(w cenie biletu)";
 const higherFoodPrice = {
-  from: "06-27",
-  to: "08-31",
+  from: "06-26",
+  to: "09-12",
   price: "(+35zł od osoby)",
+};
+
+const workshops = [
+  "Brak",
+  "WIELKA PODRÓŻ MAŁEGO ZIARENKA (30zł/ os)",
+  "OPOWIEŚĆ STAREGO LATARNIKA (30zł/ os)",
+  "TAJEMNICE BAŁTYKU (30zł/ os)",
+];
+const workshopDates = {
+  from: higherFoodPrice.from,
+  to: higherFoodPrice.to,
 };
 
 const institutionTypes = ["szkole", "przedszkolu", "obozie", "kolonii"];
@@ -57,6 +68,7 @@ export default function Booking() {
   );
   const [status, setStatus] = useState({ type: "", message: "" });
   const [dateError, setDateError] = useState("");
+  const [workshopsVisible, setWorkshopsVisible] = useState(false);
 
   const handleSubmit = async e => {
     e.preventDefault();
@@ -110,12 +122,18 @@ export default function Booking() {
 
     if (
       availableDateRanges.some(
-        p => monthAndDay >= p.from && monthAndDay <= p.to
+        p => monthAndDay >= p.from && monthAndDay <= p.to,
       )
     ) {
       setDateError("");
     } else {
       setDateError("Park nieczynny");
+    }
+
+    if (monthAndDay >= workshopDates.from && monthAndDay <= workshopDates.to) {
+      setWorkshopsVisible(true);
+    } else {
+      setWorkshopsVisible(false);
     }
   }, [selectedDate]);
 
@@ -201,9 +219,18 @@ export default function Booking() {
         className="booking-input"
         name="foodType"
         options={foodTypes.map((type, i) =>
-          i > 0 ? `${type} ${foodPrice}` : type
+          i > 0 ? `${type} ${foodPrice}` : type,
         )}
       />
+
+      {workshopsVisible && (
+        <SelectBox
+          caption="Warsztaty"
+          className="booking-input"
+          name="workshop"
+          options={workshops}
+        />
+      )}
 
       <TextBox
         caption="Dodatkowe informacje"
@@ -217,7 +244,8 @@ export default function Booking() {
           className="status-message"
           style={
             status.type === "error" ? { color: "red" } : { color: "green" }
-          }>
+          }
+        >
           {status.message}
         </pre>
       )}
