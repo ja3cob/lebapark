@@ -33,6 +33,7 @@ $childrenQuantity = htmlspecialchars(trim($input["childrenQuantity"]));
 $teacherPhone = preg_replace('/\s+/', '', htmlspecialchars(trim($input["teacherPhone"])));
 $teachersQuantity = htmlspecialchars(trim($input["teachersQuantity"]));
 $foodType = htmlspecialchars(trim($input["foodType"]));
+$workshop = htmlspecialchars(trim($input["workshop"]));
 $additionalInfo = htmlspecialchars(trim($input["additionalInfo"]));
 
 $errors = array();
@@ -106,6 +107,7 @@ Ilość dzieci: $childrenQuantity
 Ilość opiekunów: $teachersQuantity
 
 Posiłek: $foodType
+Warsztaty: $workshop
 Dodatkowe informacje: $additionalInfo
 ";
 
