@@ -29,30 +29,20 @@ const PlanYourVisit = ({ VisitRef }) => {
           <div className="visit-header">
             <img src={VisitHeader2} alt="Kalendarz" />
           </div>
-          <h4>od 25 kwietnia do 26 kwietnia: 9:00 – 17:30</h4>
+          <h4>od 24 kwietnia do 30 kwietnia: 9:00 – 17:30</h4>
           <p>kasa czynna do 16:00</p>
-          <h4>od 30 kwietnia do 3 maja: 9:00 – 18:30</h4>
+          <h4>od 1 maja do 3 maja: 9:00 – 18:30</h4>
           <p>kasa czynna do 17:00</p>
-          <h4>od 4 maja do 29 maja: 9:00 – 17:30</h4>
+          <h4>od 4 maja do 26 maja: 9:00 – 17:30</h4>
           <p>kasa czynna do 16:00</p>
-          <h4>od 30 maja do 26 czerwca: 9:00 – 18:30</h4>
+          <h4>od 27 maja do 25 czerwca: 9:00 – 18:30</h4>
           <p>kasa czynna do 17:00</p>
-          <h4>od 27 czerwca do 23 sierpnia: 9:00 – 19:30</h4>
-          <p>kasa czynna do 18:00</p>
-          <h4>od 24 sierpnia do 6 września: 9:00 – 17:30</h4>
+          <h4>od 26 czerwca do 22 sierpnia: 9:00 – 19:30</h4>
+          <p>kasa czynna do 18:30</p>
+          <h4>od 23 sierpnia do 12 września: 9:00 – 17:30</h4>
           <p>kasa czynna do 16:00</p>
 
-          <h4>od 7 września do 9 września: park nieczynny</h4>
-          <h4>od 10 września do 13 września: 9:00 – 16:30</h4>
-          <p>kasa czynna do 15:00</p>
-          <h4>od 14 września do 16 września: park nieczynny</h4>
-          <h4>od 17 września do 20 września: 9:00 – 16:30</h4>
-          <p>kasa czynna do 15:00</p>
-          <h4>od 21 września do 23 września park nieczynny</h4>
-          <h4>od 24 września do 27 września: 9:00 – 16:30</h4>
-          <p>kasa czynna do 15:00</p>
-
-          <h4>od 28 września park jest nieczynny</h4>
+          <h4>od 13 września park jest nieczynny</h4>
 
           <h4>PO ZAMKNIĘCIU KASY BILET MOŻNA KUPIĆ TYLKO ONLINE</h4>
         </div>
@@ -65,7 +55,7 @@ const PlanYourVisit = ({ VisitRef }) => {
           </h4>
           <p>Nie dotyczy grup szkolnych i przedszkolnych</p>
 
-          <h4>Bilet normalny: 119 zł</h4>
+          <h4>Bilet normalny: 125 zł</h4>
           <h4>Bilet ulgowy: 99 zł</h4>
           <p>
             Emeryci, renciści, osoby niepełnosprawne, dzieci i młodzież do 15

@@ -23,13 +23,8 @@ const voivodeShips = [
   "zachodniopomorskie",
 ];
 
-const availableDateRanges = [
-  { from: "04-25", to: "04-26" },
-  { from: "04-30", to: "09-06" },
-  { from: "09-10", to: "09-13" },
-  { from: "09-17", to: "09-20" },
-  { from: "09-24", to: "09-27" },
-];
+const bookingYear = 2027;
+const availableDateRanges = [{ from: "04-24", to: "09-12" }];
 
 const foodTypes = [
   "Bez posiłku",
@@ -58,7 +53,7 @@ export default function Booking() {
 
   const [foodPrice, setFoodPrice] = useState(defaultFoodPrice);
   const [selectedDate, setSelectedDate] = useState(
-    new Date().toISOString().split("T")[0]
+    new Date().toISOString().split("T")[0],
   );
   const [status, setStatus] = useState({ type: "", message: "" });
   const [dateError, setDateError] = useState("");
@@ -135,12 +130,8 @@ export default function Booking() {
             name="date"
             value={selectedDate}
             onChange={e => setSelectedDate(e.target.value)}
-            min={new Date().toISOString().split("T")[0]}
-            max={
-              new Date(new Date().getFullYear() + "-12-31")
-                .toISOString()
-                .split("T")[0]
-            }
+            min={bookingYear + "-01-01"}
+            max={bookingYear + "-12-31"}
             required
           />
           <span className="booking-date-error">{dateError}</span>
