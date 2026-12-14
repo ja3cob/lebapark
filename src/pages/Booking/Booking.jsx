@@ -223,14 +223,12 @@ export default function Booking() {
         )}
       />
 
-      {workshopsVisible && (
-        <SelectBox
-          caption="Warsztaty"
-          className="booking-input"
-          name="workshop"
-          options={workshops}
-        />
-      )}
+      <SelectBox
+        caption="Warsztaty"
+        className="booking-input"
+        name="workshop"
+        options={workshopsVisible ? workshops : [workshops[0]]}
+      />
 
       <TextBox
         caption="Dodatkowe informacje"
