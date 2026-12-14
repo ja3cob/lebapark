@@ -46,8 +46,8 @@ const workshops = [
   "TAJEMNICE BAŁTYKU (30zł/ os)",
 ];
 const workshopDates = {
-  from: higherFoodPrice.from,
-  to: higherFoodPrice.to,
+  from: availableDateRanges[0].from,
+  to: "06-25",
 };
 
 const institutionTypes = ["szkole", "przedszkolu", "obozie", "kolonii"];
@@ -244,8 +244,7 @@ export default function Booking() {
           className="status-message"
           style={
             status.type === "error" ? { color: "red" } : { color: "green" }
-          }
-        >
+          }>
           {status.message}
         </pre>
       )}
